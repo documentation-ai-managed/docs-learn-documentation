@@ -1,0 +1,117 @@
+---
+title: Quickstart Guide
+description: Set up your first documentation space quickly and start creating content right away.
+---
+
+## Get Started in Minutes
+
+You can launch your first documentation space with learn in under five minutes. This guide walks you through creating a new space, adding your initial page, and navigating the interface. No prior setup required—just follow these steps.
+
+<Callout kind="tip">
+  Use the web dashboard for the fastest start, or the CLI for automation.
+</Callout>
+
+<Steps>
+  <Step title="Create a New Space" icon="plus">
+    Log in to your learn account at `https://app.learn-docs.com`. Click **New Space** in the dashboard.
+
+    Name your space, such as `my-project-docs`, and select a template like "Empty" or "API Reference".
+
+    ```bash
+    # Or use CLI for scripted setup
+    npx learn@latest create space my-project-docs --template empty
+    ```
+  </Step>
+
+  <Step title="Add Your First Page" icon="file-plus">
+    In your new space, select **Pages** from the sidebar. Click **+ New Page**.
+
+    Enter a title like "Introduction" and add initial content:
+
+    ```markdown
+    # Welcome to My Project
+
+    This is your first documentation page.
+    ```
+
+    Save and publish. Your page now appears in the navigation.
+  </Step>
+
+  <Step title="Explore Basic Navigation" icon="menu">
+    Use the left sidebar to manage pages. Drag to reorder, or use **Settings** for space-wide options.
+
+    Preview your site with **Publish** > **Live Preview**.
+  </Step>
+</Steps>
+
+## Platform-Specific Setup
+
+Choose your preferred method to initialize a space.
+
+<Tabs>
+  <Tab title="Web Dashboard" icon="globe">
+    Access `https://app.learn-docs.com` and follow the UI steps above. Ideal for beginners.
+  </Tab>
+
+  <Tab title="CLI" icon="terminal">
+    Install the CLI globally:
+
+    <CodeGroup tabs="npm,yarn">
+      ```bash
+      npm install -g @learn/cli
+      ```
+
+      ```bash
+      yarn global add @learn/cli
+      ```
+    </CodeGroup>
+
+    Create and deploy:
+
+    ```bash
+    learn init my-project-docs
+    cd my-project-docs
+    learn publish
+    ```
+  </Tab>
+</Tabs>
+
+## Next Steps
+
+Dive deeper with these resources.
+
+<Columns cols={3}>
+  <Card title="Customize Themes" icon="palette" href="/docs/themes">
+    Apply your brand colors, like `#3B82F6`, and custom layouts.
+  </Card>
+
+  <Card title="Add Components" icon="puzzle" href="/docs/components">
+    Enhance pages with interactive elements like tabs and steps.
+  </Card>
+
+  <Card title="Version Control" icon="git-branch" href="/docs/git-integration">
+    Connect to GitHub for collaborative editing.
+  </Card>
+</Columns>
+
+## Common Issues
+
+<ExpandableGroup>
+  <Expandable title="Space creation fails" default-open="false">
+    Check your network connection and API limits. Run `learn status` in CLI to verify authentication with `YOUR_API_KEY`.
+  </Expandable>
+
+  <Expandable title="Page not publishing">
+    Ensure Markdown syntax is valid. Test with a simple page first.
+  </Expandable>
+</ExpandableGroup>
+
+```mermaid
+graph LR
+    A[Log In] --> B[New Space]
+    B --> C[Add Page]
+    C --> D[Publish & Navigate]
+    D --> E[Done]
+```
+
+Your documentation space is now live. Start editing pages to organize your project content.

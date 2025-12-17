@@ -1,0 +1,108 @@
+---
+title: Introduction to learn Documentation
+description: Discover the learn Documentation platform, your default space for organizing and managing project documentation efficiently.
+---
+
+## Platform Overview
+
+Welcome to learn Documentation, your centralized hub for creating, organizing, and publishing project documentation. You get a dedicated space to manage all docs with version control, search, and collaboration tools built-in. Streamline your workflow by structuring content in folders, linking pages, and embedding interactive elements like code snippets and diagrams.
+
+This platform supports MDX for rich formatting, integrates with Git for seamless updates, and scales for teams of any size. Start by creating your first page and explore features tailored for developers, product managers, and technical writers.
+
+```mermaid
+graph LR
+    A[Create Project] --> B[Add Pages]
+    B --> C[Collaborate & Review]
+    C --> D[Publish & Share]
+```
+
+## Key Features
+
+learn Documentation offers powerful tools to enhance your documentation process.
+
+<Columns cols={3}>
+  <Card title="Rich MDX Editor" icon="edit-3" href="/docs/editor">
+    Write with Markdown and JSX components for interactive docs.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="/docs/versions">
+    Track changes with Git integration and rollback anytime.
+  </Card>
+  <Card title="Search & Navigation" icon="search" href="/docs/search">
+    Full-text search and sidebar navigation for quick access.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Customize your docs with the brand color `#3B82F6` for headers and accents.
+</Callout>
+
+## Getting Started
+
+Follow these steps to set up your first documentation project.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at `https://learn-docs.com` and verify your email.
+  </Step>
+  <Step title="New Project" icon="plus">
+    Click "New Space" and name it, like "My Project Docs".
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Create `introduction.mdx` and start writing.
+  </Step>
+</Steps>
+
+### Platform Setup
+
+Choose your preferred method to integrate learn Documentation.
+
+<Tabs>
+  <Tab title="CLI" icon="terminal">
+    Install the CLI tool and initialize your project.
+
+    <CodeGroup tabs="npm,yarn">
+```bash
+npm install -g @learn/docs-cli
+learn-docs init my-project
+```
+```bash
+yarn global add @learn/docs-cli
+learn-docs init my-project
+```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Web UI" icon="globe">
+    Use the browser-based editor—no local setup required.
+
+    1. Log in to your dashboard.
+    2. Select "New Page".
+    3. Paste your MDX content and publish.
+  </Tab>
+</Tabs>
+
+## Advanced Tips
+
+<ExpandableGroup>
+  <Expandable title="Customize Themes" default-open="false">
+    Edit `theme.config.js` to set your brand color:
+
+````jsx
+export default {
+  color: '#3B82F6',
+  logo: '/logo.svg'
+};
+````
+
+  </Expandable>
+  <Expandable title="Embed Components">
+    Use components like `<Callout>` for notes and `<Steps>` for guides directly in your MDX.
+  </Expandable>
+</ExpandableGroup>
+
+| Feature | Benefit | Example Use Case |
+|---------|---------|------------------|
+| MDX Components | Interactive docs | Tutorials with code tabs |
+| Git Sync | Version history | Team collaboration |
+| Custom Domains | Branded sites | Public API docs |
+
+You now have everything to build efficient documentation. Explore more in the sidebar.

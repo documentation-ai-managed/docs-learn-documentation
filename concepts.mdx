@@ -1,0 +1,125 @@
+---
+title: Core Concepts
+description: Understand the foundational elements of learn Documentation to build effective project docs.
+---
+
+## Overview
+
+Learn Documentation provides a flexible platform to create, organize, and collaborate on project documentation. You structure your content using **Documentation Spaces**, manage pages hierarchically, and enable team collaboration. Master these core concepts to build scalable and maintainable docs.
+
+<Columns cols={3}>
+  <Card title="Documentation Spaces" icon="package" href="#">
+    Isolated environments for projects or teams.
+  </Card>
+  <Card title="Page Organization" icon="layers" href="#">
+    Hierarchical structure with frontmatter and navigation.
+  </Card>
+  <Card title="Collaboration Basics" icon="users" href="#">
+    Real-time editing and version control integration.
+  </Card>
+</Columns>
+
+## Documentation Spaces
+
+A Documentation Space acts as a dedicated container for your project's docs. You create separate spaces for different products, teams, or initiatives to keep content organized.
+
+<Steps>
+  <Step title="Create a Space" icon="plus">
+    Navigate to the Spaces dashboard and click "New Space". Enter a name like "API Docs" and select your brand color `#3B82F6`.
+  </Step>
+  <Step title="Configure Settings" icon="settings">
+    Set permissions for viewers and editors. Enable features like search indexing.
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Create your first page using the "New Page" button.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use one space per major project to simplify access control and navigation.
+</Callout>
+
+## Page Organization
+
+Organize pages using a clear hierarchy with frontmatter for metadata and MDX for rich content. You define navigation through file structure and explicit links.
+
+<Tabs>
+  <Tab title="Hierarchical" icon="tree">
+    Structure pages in folders for automatic sidebar navigation.
+
+    ```
+    docs/
+    ├── index.mdx
+    ├── concepts/
+    │   └── spaces.mdx
+    └── api/
+        └── endpoints.mdx
+    ```
+
+    This creates nested menus.
+  </Tab>
+  <Tab title="Flat Structure" icon="layout">
+    Keep all pages at root level for simple projects.
+
+    ```
+    docs/
+    ├── readme.mdx
+    ├── quickstart.mdx
+    └── faq.mdx
+    ```
+
+    Ideal for small docs sites.
+  </Tab>
+</Tabs>
+
+Every page starts with YAML frontmatter:
+
+<CodeGroup tabs="Standard,Advanced">
+  ```yaml
+  ---
+  title: My Page
+  description: Page summary
+  ---
+  ```
+  ```yaml
+  ---
+  title: API Reference
+  description: Endpoint details
+  tags: ["api", "reference"]
+  ---
+  ```
+</CodeGroup>
+
+```mermaid
+graph TD
+    A[Root Page] --> B[Concepts]
+    A --> C[Guides]
+    B --> D[Spaces]
+    B --> E[Organization]
+    C --> F[Quickstart]
+```
+
+## Collaboration Basics
+
+Enable team editing with real-time previews and Git integration. You assign roles like Editor or Viewer.
+
+<ExpandableGroup>
+  <Expandable title="Role Permissions" default-open="true">
+    
+    | Role     | Can Edit | Can Publish | Can Delete |
+    |----------|----------|-------------|------------|
+    | Admin    | Yes      | Yes         | Yes        |
+    | Editor   | Yes      | No          | No         |
+    | Viewer   | No       | No          | No         |
+
+  </Expandable>
+  <Expandable title="Version Control">
+    Connect to GitHub for pull requests and history. Changes trigger automatic builds.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="info">
+  Always review changes before publishing to maintain doc quality.
+</Callout>
+
+These concepts form the foundation. Start by creating your first space and experiment with page layouts to suit your project.

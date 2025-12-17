@@ -1,0 +1,129 @@
+---
+title: Changelog
+description: Review the version history of learn Documentation, including new features and updates.
+---
+
+## Overview
+
+Stay updated with the latest releases of learn Documentation. You access new features, improvements, and bug fixes through these release notes. Each version includes detailed changes to help you upgrade smoothly.
+
+<Columns cols={3}>
+  <Card title="Latest" icon="zap" href="#latest">
+    v1.2.0 - New interactive components
+  </Card>
+  <Card title="Previous" icon="package" href="#previous">
+    v1.1.0 - Performance enhancements
+  </Card>
+  <Card title="Initial" icon="rocket" href="#initial">
+    v1.0.0 - Core documentation system
+  </Card>
+</Columns>
+
+## Latest Release Notes
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added `<Tabs>` and `<CodeGroup>` components for multi-platform examples
+- Introduced `<Columns>` layout for feature grids and navigation cards
+- Enhanced Mermaid diagram support with safer parsing rules
+
+## Improvements
+
+- Optimized MDX parsing speed by `>30%`
+- Better escaping for special characters like `{` and `<` in prose
+- Improved accessibility with required `alt` text on all `<Image>` components
+
+## Bug Fixes
+
+- Fixed nested code block rendering issues
+- Resolved heading hierarchy validation errors
+- Corrected attribute quoting in JSX components
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Support for `<Steps>` and `<Callout>` components in tutorials
+- `<ParamField>` and `<ResponseField>` for API documentation
+- `<Video>` and `<Iframe>` embeds for media content
+
+## Bug Fixes
+
+- Patched self-closing component errors with children
+- Fixed blank line requirements in JSX markdown
+- Updated Lucide icon references to exact names
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core MDX generation with YAML frontmatter validation
+- `<Update>` components for changelog pages
+- `<Card>` and `<Expandable>` for rich layouts
+
+## Breaking Changes
+
+- Removed H1 headings; always start with H2
+- Enforced double quotes for all JSX string attributes
+- Mandatory escaping of `{`, `}`, `<`, `>` in text
+
+</Update>
+
+## Upgrading to the Latest Version
+
+Follow these steps to upgrade your learn Documentation site. You run the commands in your project root.
+
+<Steps>
+  <Step title="Backup Your Site" icon="save">
+    Create a backup of your current documentation.
+  </Step>
+  <Step title="Update Package" icon="package">
+    <CodeGroup tabs="npm,yarn">
+      ```bash
+      npm install learn-docs@latest
+      ```
+      ```bash
+      yarn add learn-docs@latest
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Rebuild Docs" icon="refresh-cw">
+    ```bash
+    npm run build:docs
+    ```
+    Review the changelog above for any breaking changes.
+  </Step>
+  <Step title="Deploy" icon="upload-cloud">
+    Push changes to your hosting provider.
+  </Step>
+</Steps>
+
+<Callout kind="alert">
+
+**Breaking Changes in v1.2.0:** Update all `<Callout kind='info'>` to use double quotes: `<Callout kind="info">`. Test parsing before deploying.
+
+</Callout>
+
+## Upcoming Changes
+
+<Expandable title="What's Coming Next" default-open="false">
+
+You can expect these enhancements in future releases:
+
+- Native support for more diagram types beyond Mermaid
+- AI-assisted component suggestions
+- Advanced search across documentation pages
+
+<Callout kind="tip">
+
+Provide feedback on GitHub to influence priorities.
+
+</Callout>
+
+</Expandable>
